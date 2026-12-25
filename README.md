@@ -26,7 +26,7 @@ I'm a computer science student in Ottawa who likes building things people can pl
 <a href="https://github.com/aryanpatel08-git/nasahackathon"><img src="assets/lunar-life.jpg" alt="Lunar Life screenshot" width="100%"></a>
 <h3>Lunar Life</h3>
 <p>Run a lunar outpost and protect the crew from a solar storm based on real NASA data. Built by a team of three for the 2026 NASA Space Apps Challenge.</p>
-<p><a href="https://github.com/aryanpatel08-git/nasahackathon">Code</a></p>
+<p><a href="https://web-three-hazel-93.vercel.app/">Play it</a> &nbsp;·&nbsp; <a href="https://github.com/aryanpatel08-git/nasahackathon">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/aryanpatel08-git/frost-fright"><img src="assets/frost-fright.jpg" alt="Frost Fright screenshot" width="100%"></a>

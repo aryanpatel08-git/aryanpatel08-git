@@ -1,6 +1,6 @@
 <a href="https://portfolio-five-rose-r8dmvqs38m.vercel.app"><img src="assets/banner.jpg" alt="Aryan Patel. Computer science at Carleton University, AI and machine learning stream." width="100%"></a>
 
-I'm a computer science student in Ottawa who likes building things people can play with: games, study tools and AI experiments. In January 2027 I'm joining Carleton Blueprint, a student club that builds technology for nonprofits, as Vice President of Socials.
+I build games, study tools and AI experiments. Incoming VP of Socials at Carleton Blueprint.
 
 **[Website](https://portfolio-five-rose-r8dmvqs38m.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/aryan-patel-6491b3419/)**
 
